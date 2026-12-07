@@ -1,7 +1,7 @@
 ![1](https://github.com/user-attachments/assets/afb4bf58-2cdd-4334-8ac7-15944da19190)
 
                                                      Hi, I'm ---Nikhil Wankhede!--- 👋
-                                                       -----Full Stack Software Developer-----
+                                                  -----Full Stack Software Developer-----
                                       🔥 Software Engineer grinding hard to make something cool 
 
 # 💫 About Me:
