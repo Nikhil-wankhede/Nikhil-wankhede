@@ -5,7 +5,7 @@
                                       🔥 Software Engineer grinding hard to make something cool 
 
 # 💫 About Me:
-Full Stack Python Developer with 3+ years of experience building scalable web applications and RESTful APIs. Proven<br>expertise in Python, Django, Flask, React, and cloud technologies (AWS). Strong foundation in data structures, algorithms,<br>and system design. Passionate about leveraging ML/AI technologies to solve complex problems. Seeking opportunities to<br>contribute to innovative projects at scale.
+Full Stack Python Developer with 4+ years of experience building scalable web applications and RESTful APIs. Proven<br>expertise in Python, Django, Flask, React, and cloud technologies (AWS). Strong foundation in data structures, algorithms,<br>and system design. Passionate about leveraging ML/AI technologies to solve complex problems. Seeking opportunities to<br>contribute to innovative projects at scale.
 
 
 ## 🌐 Socials:
